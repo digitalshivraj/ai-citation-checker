@@ -1,0 +1,81 @@
+[
+  {
+    "question": "best dentist in Leeds for nervous patients",
+    "engine": "perplexity",
+    "text": "For nervous patients in Leeds, Bright Smile Leeds and City Dental both offer sedation. Northgate Dental runs a dedicated anxious-patient clinic with longer appointments.",
+    "sources": [
+      "https://brightsmile-leeds.example/sedation",
+      "https://citydental-leeds.example/nervous-patients",
+      "https://northgate-dental.example/nervous-patients",
+      "https://www.reddit.com/r/Leeds/comments/abc"
+    ],
+    "error": null
+  },
+  {
+    "question": "best dentist in Leeds for nervous patients",
+    "engine": "openai",
+    "text": "Two practices are often recommended for anxious patients: Bright Smile Leeds and City Dental Leeds.",
+    "sources": [
+      "https://brightsmile-leeds.example/sedation",
+      "https://citydental-leeds.example/nervous-patients",
+      "https://www.yelp.com/search?find_desc=dentist&find_loc=Leeds"
+    ],
+    "error": null
+  },
+  {
+    "question": "emergency dentist Leeds open on Sunday",
+    "engine": "perplexity",
+    "text": "City Dental Leeds lists Sunday emergency slots. You can also call NHS 111.",
+    "sources": [
+      "https://citydental-leeds.example/emergency",
+      "https://www.nhs.uk/nhs-services/dentists/"
+    ],
+    "error": null
+  },
+  {
+    "question": "emergency dentist Leeds open on Sunday",
+    "engine": "openai",
+    "text": "Northgate Dental offers same-day emergency appointments, including Sundays (https://blog.northgate-dental.example/sunday-hours).",
+    "sources": [
+      "https://citydental-leeds.example/emergency"
+    ],
+    "error": null
+  },
+  {
+    "question": "how much do dental implants cost in Leeds",
+    "engine": "perplexity",
+    "text": "A single implant in Leeds usually costs between 2,000 and 2,800 pounds. Leeds Implant Centre and Bright Smile Leeds publish price lists.",
+    "sources": [
+      "https://leedsimplantcentre.example/prices",
+      "https://brightsmile-leeds.example/implants"
+    ],
+    "error": null
+  },
+  {
+    "question": "how much do dental implants cost in Leeds",
+    "engine": "openai",
+    "text": "",
+    "sources": [],
+    "error": "HTTP 429: rate limit reached"
+  },
+  {
+    "question": "Northgate Dental Leeds reviews",
+    "engine": "perplexity",
+    "text": "Northgate Dental has mostly positive reviews, with patients praising the reception team.",
+    "sources": [
+      "https://www.google.com/maps/place/northgate",
+      "https://www.trustpilot.com/review/northgate-dental.example"
+    ],
+    "error": null
+  },
+  {
+    "question": "Northgate Dental Leeds reviews",
+    "engine": "openai",
+    "text": "Reviews for Northgate Dental are largely positive. See their own page for patient stories.",
+    "sources": [
+      "https://northgate-dental.example/reviews",
+      "https://www.google.com/maps/place/northgate"
+    ],
+    "error": null
+  }
+]
